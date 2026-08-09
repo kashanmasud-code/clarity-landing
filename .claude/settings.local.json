@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(taskkill //F //IM node.exe //FI \"WINDOWTITLE eq*\")",
+      "Bash(pkill -f \"serve.js\")"
+    ]
+  }
+}
